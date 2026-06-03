@@ -1,0 +1,180 @@
+{
+  "usuarios": [
+    {
+      "id": "6a1fcb17df13ac36e8b07a41",
+      "nombre": "Julian Peña",
+      "correo": "julian.pena@fixcar.com",
+      "password": "Julian123*",
+      "telefono": "3001234567"
+    },
+    {
+      "id": "6a1fcb17df13ac36e8b07a42",
+      "nombre": "Laura Mendoza",
+      "correo": "laura.mendoza@fixcar.com",
+      "password": "Laura123*",
+      "telefono": "3019876543"
+    }
+  ],
+  "vehiculos": [
+    {
+      "id": "6a20276741bf540e39593ebe",
+      "placa": "ABC123",
+      "marca": "Toyota",
+      "modelo": "Corolla",
+      "anio": 2020,
+      "color": "Blanco",
+      "idUsuario": "6a1fcb17df13ac36e8b07a41"
+    },
+    {
+      "id": "6a20276741bf540e39593ebf",
+      "placa": "XYZ789",
+      "marca": "Mazda",
+      "modelo": "CX-5",
+      "anio": 2022,
+      "color": "Gris",
+      "idUsuario": "6a1fcb17df13ac36e8b07a42"
+    }
+  ],
+  "citas": [
+    {
+      "id": "6a2028be230a3763ec4eb240",
+      "fecha": "2026-06-10",
+      "hora": "08:30",
+      "descripcion": "Revision general y cambio de aceite",
+      "estado": "PROGRAMADA",
+      "idUsuario": "6a1fcb17df13ac36e8b07a41",
+      "idVehiculo": "6a20276741bf540e39593ebe"
+    },
+    {
+      "id": "6a2028be230a3763ec4eb241",
+      "fecha": "2026-06-11",
+      "hora": "14:00",
+      "descripcion": "Diagnostico de frenos",
+      "estado": "CONFIRMADA",
+      "idUsuario": "6a1fcb17df13ac36e8b07a42",
+      "idVehiculo": "6a20276741bf540e39593ebf"
+    }
+  ],
+  "servicios": [
+    {
+      "id": "6a2029d6230a3763ec4eb250",
+      "nombre": "Cambio de aceite",
+      "descripcion": "Sustitucion de aceite y filtro",
+      "precio": 150000.0,
+      "duracionHoras": 2
+    },
+    {
+      "id": "6a2029d6230a3763ec4eb251",
+      "nombre": "Revision de frenos",
+      "descripcion": "Inspeccion y ajuste del sistema de frenos",
+      "precio": 220000.0,
+      "duracionHoras": 3
+    }
+  ],
+  "historial_servicios": [
+    {
+      "id": "6a202af1230a3763ec4eb260",
+      "idVehiculo": "6a20276741bf540e39593ebe",
+      "idCita": "6a2028be230a3763ec4eb240",
+      "idServicio": "6a2029d6230a3763ec4eb250",
+      "descripcion": "Cambio de aceite realizado sin novedades",
+      "fechaRegistro": "2026-06-10",
+      "observaciones": "Se recomienda proximo cambio en 5000 km",
+      "costoFinal": 150000.0
+    },
+    {
+      "id": "6a202af1230a3763ec4eb261",
+      "idVehiculo": "6a20276741bf540e39593ebf",
+      "idCita": "6a2028be230a3763ec4eb241",
+      "idServicio": "6a2029d6230a3763ec4eb251",
+      "descripcion": "Revision de frenos con ajuste preventivo",
+      "fechaRegistro": "2026-06-11",
+      "observaciones": "Pastillas al 40 por ciento de vida util",
+      "costoFinal": 220000.0
+    }
+  ],
+  "estados_servicio": [
+    {
+      "id": "6a202c10230a3763ec4eb270",
+      "idCita": "6a2028be230a3763ec4eb240",
+      "idVehiculo": "6a20276741bf540e39593ebe",
+      "estado": "EN_PROCESO",
+      "descripcion": "Vehiculo en bahia de servicio",
+      "fechaActualizacion": "2026-06-10"
+    },
+    {
+      "id": "6a202c10230a3763ec4eb271",
+      "idCita": "6a2028be230a3763ec4eb241",
+      "idVehiculo": "6a20276741bf540e39593ebf",
+      "estado": "EN_REVISION",
+      "descripcion": "Inspeccion inicial del sistema de frenos",
+      "fechaActualizacion": "2026-06-11"
+    }
+  ],
+  "notificaciones": [
+    {
+      "id": "6a202d3a230a3763ec4eb280",
+      "idUsuario": "6a1fcb17df13ac36e8b07a41",
+      "titulo": "Recordatorio de cita",
+      "mensaje": "Tu cita esta programada para el 2026-06-10 a las 08:30",
+      "fechaEnvio": "2026-06-09",
+      "leida": false
+    },
+    {
+      "id": "6a202d3a230a3763ec4eb281",
+      "idUsuario": "6a1fcb17df13ac36e8b07a42",
+      "titulo": "Estado del servicio actualizado",
+      "mensaje": "Tu vehiculo ya se encuentra en revision",
+      "fechaEnvio": "2026-06-11",
+      "leida": true
+    }
+  ],
+  "clientes": [
+    {
+      "id": "6a202e54230a3763ec4eb290",
+      "nombre": "Carlos Ramirez",
+      "correo": "carlos.ramirez@correo.com",
+      "telefono": "3104567890",
+      "direccion": "Calle 45 #12-30, Bogota"
+    },
+    {
+      "id": "6a202e54230a3763ec4eb291",
+      "nombre": "Diana Torres",
+      "correo": "diana.torres@correo.com",
+      "telefono": "3206547890",
+      "direccion": "Carrera 18 #90-15, Medellin"
+    }
+  ],
+  "mecanicos": [
+    {
+      "id": "6a202f6b230a3763ec4eb2a0",
+      "nombre": "Andres Gomez",
+      "correo": "andres.gomez@fixcar.com",
+      "telefono": "3112223344",
+      "especialidad": "Mecanica general"
+    },
+    {
+      "id": "6a202f6b230a3763ec4eb2a1",
+      "nombre": "Natalia Rojas",
+      "correo": "natalia.rojas@fixcar.com",
+      "telefono": "3123334455",
+      "especialidad": "Sistema de frenos"
+    }
+  ],
+  "administradores": [
+    {
+      "id": "6a203085230a3763ec4eb2b0",
+      "nombre": "Miguel Castro",
+      "correo": "miguel.castro@fixcar.com",
+      "telefono": "3134445566",
+      "cargo": "Administrador general"
+    },
+    {
+      "id": "6a203085230a3763ec4eb2b1",
+      "nombre": "Paula Herrera",
+      "correo": "paula.herrera@fixcar.com",
+      "telefono": "3145556677",
+      "cargo": "Coordinadora operativa"
+    }
+  ]
+}

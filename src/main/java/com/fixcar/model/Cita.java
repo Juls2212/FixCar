@@ -17,7 +17,7 @@ public class Cita {
     private String fecha;
     private String hora;
     private String descripcion;
-    private String estado;
+    private EstadoCita estado;
     private String idUsuario;
     private String idVehiculo;
 }
